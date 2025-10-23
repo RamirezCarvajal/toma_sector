@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toma de Sector (Nodo)</title>
+  <link rel="stylesheet" href="styles.css">
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+  <h1>Toma de Sector</h1>
+
+  <div class="section">
+    <h2>Nodo</h2>
+    <label>Nombre del nodo:</label>
+    <input type="text" id="nombreNodo">
+    <label>Foto telemetría:</label>
+    <input type="file" id="fotoTelemetria" multiple accept="image/*">
+    <label>Foto KOU (3 fotos):</label>
+    <input type="file" id="fotoKou" multiple accept="image/*">
+    <label>Foto QoE:</label>
+    <input type="file" id="fotoQoe" multiple accept="image/*">
+    <label>Foto Nodo:</label>
+    <input type="file" id="fotoNodo" multiple accept="image/*">
+    <div class="check-group">
+      <label><input type="checkbox" id="herrajeNodo"> Herraje</label>
+      <label><input type="checkbox" id="candadoNodo"> Candado</label>
+      <label><input type="checkbox" id="guayaNodo"> Guaya</label>
+      <label><input type="checkbox" id="tierraNodo"> Tierra</label>
+    </div>
+    <label>Observaciones:</label>
+    <textarea id="obsNodo"></textarea>
+  </div>
+
+  <div class="section">
+    <h2>Fuente</h2>
+    <label>Foto Fuente:</label>
+    <input type="file" id="fotoFuente" multiple accept="image/*">
+    <div class="check-group">
+      <label><input type="checkbox" id="gabineteFuente"> Gabinete</label>
+      <label><input type="checkbox" id="candadoFuente"> Candado</label>
+    </div>
+    <label>Observaciones:</label>
+    <textarea id="obsFuente"></textarea>
+  </div>
+
+  <!-- Activos -->
+  <div class="section">
+    <h2>Activo 1</h2>
+    <label>Nombre Activo 1:</label>
+    <input type="text" id="nombreActivo1">
+    <label>Foto Activo 1:</label>
+    <input type="file" id="fotoActivo1" multiple accept="image/*">
+    <div class="check-group">
+      <label><input type="checkbox" id="herrajeA1"> Herraje</label>
+      <label><input type="checkbox" id="guallaA1"> Gualla</label>
+      <label><input type="checkbox" id="tierraA1"> Tierra</label>
+    </div>
+    <label>Observaciones:</label>
+    <textarea id="obsA1"></textarea>
+  </div>
+
+  <div class="section">
+    <h2>Activo 2</h2>
+    <label>Nombre Activo 2:</label>
+    <input type="text" id="nombreActivo2">
+    <label>Foto Activo 2:</label>
+    <input type="file" id="fotoActivo2" multiple accept="image/*">
+    <div class="check-group">
+      <label><input type="checkbox" id="herrajeA2"> Herraje</label>
+      <label><input type="checkbox" id="guallaA2"> Gualla</label>
+      <label><input type="checkbox" id="tierraA2"> Tierra</label>
+    </div>
+    <label>Observaciones:</label>
+    <textarea id="obsA2"></textarea>
+  </div>
+
+  <div class="section">
+    <h2>Activo 3</h2>
+    <label>Nombre Activo 3:</label>
+    <input type="text" id="nombreActivo3">
+    <label>Foto Activo 3:</label>
+    <input type="file" id="fotoActivo3" multiple accept="image/*">
+    <div class="check-group">
+      <label><input type="checkbox" id="herrajeA3"> Herraje</label>
+      <label><input type="checkbox" id="guallaA3"> Gualla</label>
+      <label><input type="checkbox" id="tierraA3"> Tierra</label>
+    </div>
+    <label>Observaciones:</label>
+    <textarea id="obsA3"></textarea>
+  </div>
+
+  <div class="section">
+    <h2>Recorrido del nodo</h2>
+    <label>Fotos (3):</label>
+    <input type="file" id="fotoRecorrido" multiple accept="image/*">
+    <label>Observaciones:</label>
+    <textarea id="obsRecorrido"></textarea>
+  </div>
+
+  <div class="section">
+    <h2>Infraestructura del nodo</h2>
+    <label>Fotos (3):</label>
+    <input type="file" id="fotoInfraestructura" multiple accept="image/*">
+    <label>Observaciones:</label>
+    <textarea id="obsInfraestructura"></textarea>
+  </div>
+
+  <button onclick="generarPDF()">Generar PDF</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
